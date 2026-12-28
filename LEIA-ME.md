@@ -16,7 +16,7 @@ Tudo fica em `dados-da-loja.js`. O telefone, os botões do WhatsApp, o mapa, o h
 
 ## Publicação
 
-No ar em https://tradimax-racoes.vercel.app (conta workbenchdev). Mudar um arquivo aqui não muda o site no ar: é preciso publicar de novo, dentro desta pasta, com `npx vercel deploy --prod --scope workbenchdev`.
+No ar em https://tradimax-racoes.vercel.app (conta workbenchdev). Cada envio para a `main` deste repositório publica o site sozinho.
 
 ## Imagens
 
